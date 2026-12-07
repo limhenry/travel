@@ -5,7 +5,7 @@
         HENRY'S TRAVEL PROGRESS
       </NuxtLink>
       <button
-        class="-ml-2 transition hover:bg-gray-200 dark:hover:bg-gray-700 p-2 rounded-full opacity-90"
+        class="-ml-2 cursor-pointer transition hover:bg-gray-200 dark:hover:bg-gray-700 p-2 rounded-full opacity-90"
         title="Toggle light/dark theme"
         @click="toggleTheme"
       >

@@ -2,7 +2,7 @@
   <div>
     <Header />
     <div class="grid gap-4 max-w-screen-xl mx-auto w-full p-4">
-      <div class="grid grid-cols-[auto,1fr]">
+      <div class="grid grid-cols-[auto_1fr]">
         <div class="grid grid-flow-col justify-start gap-2 font-semibold">
           <div>
             <span>All Countries </span>

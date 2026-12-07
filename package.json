@@ -10,12 +10,15 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "nuxt": "^3.19.3",
-    "vue": "^3.5.32"
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^3.4.18"
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "overrides": {
+    "minimatch": "^11.0.10",
+    "tar": "^8.1.4"
   }
 }

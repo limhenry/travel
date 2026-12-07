@@ -1,11 +1,17 @@
+import tailwindcss from '@tailwindcss/vite'
+
 export default defineNuxtConfig({
-  compatibilityDate: '2024-04-03',
+  compatibilityDate: '2026-12-07',
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
-  postcss: {
-    plugins: {
-      tailwindcss: {},
-      autoprefixer: {},
+  vite: {
+    plugins: [
+      tailwindcss(),
+    ],
+  },
+  nitro: {
+    cloudflare: {
+      nodeCompat: false,
     },
   },
   app: {
@@ -17,7 +23,7 @@ export default defineNuxtConfig({
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { hid: 'description', name: 'description', content: '' },
+        { key: 'description', name: 'description', content: '' },
         { name: 'format-detection', content: 'telephone=no' }
       ],
       link: [
@@ -28,7 +34,7 @@ export default defineNuxtConfig({
       },
       script: [
         {
-          hid: 'theme',
+          key: 'theme',
           innerHTML: `
             if (typeof theme === 'undefined') {
               if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
@@ -41,7 +47,7 @@ export default defineNuxtConfig({
           type: 'text/javascript',
         },
         {
-          hid: 'speculationrules',
+          key: 'speculationrules',
           innerHTML: `
             {
               "prerender": [{
