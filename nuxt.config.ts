@@ -9,6 +9,11 @@ export default defineNuxtConfig({
       tailwindcss(),
     ],
   },
+  nitro: {
+    cloudflare: {
+      nodeCompat: false,
+    },
+  },
   app: {
     head: {
       title: 'Henry\'s Travel Achievements',

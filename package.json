@@ -16,5 +16,9 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5"
+  },
+  "overrides": {
+    "minimatch": "^11.0.10",
+    "tar": "^8.1.4"
   }
 }
