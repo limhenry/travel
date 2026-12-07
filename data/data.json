@@ -219,13 +219,19 @@
     "id": "nl",
     "name": "Netherlands",
     "max": 12,
-    "visited": ["north_holland", "utrecht", "south_holland"]
+    "visited": [
+      "north_holland",
+      "utrecht",
+      "south_holland",
+      "groningen",
+      "drenthe"
+    ]
   },
   {
     "id": "ch",
     "name": "Switzerland",
     "max": 26,
-    "visited": ["basel-stadt"]
+    "visited": ["basel-stadt", "ticino"]
   },
   {
     "id": "fr",
@@ -268,7 +274,14 @@
     "id": "it",
     "name": "Italy",
     "max": 20,
-    "visited": ["veneto", "trentino-alto_adige"]
+    "visited": [
+      "veneto",
+      "trentino-alto_adige",
+      "liguria",
+      "tuscany",
+      "emilia-romagna",
+      "lombardy"
+    ]
   },
   {
     "id": "uz",
@@ -403,5 +416,11 @@
     "name": "Sweden",
     "max": 21,
     "visited": ["skane_county"]
+  },
+  {
+    "id": "es",
+    "name": "Spain",
+    "max": 19,
+    "visited": ["andalusia"]
   }
 ]

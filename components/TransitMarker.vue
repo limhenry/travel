@@ -8,10 +8,12 @@
 <style>
 :root {
   --transit-marker-bg-color: #fff;
+  --transit-marker-border-color: var(--color-gray-600);
 }
 
 html.dark {
   --transit-marker-bg-color: #1f2937;
+  --transit-marker-border-color: var(--color-gray-400);
 }
 </style>
 
@@ -27,8 +29,6 @@ html.dark {
 }
 
 .box {
-  @apply border-2 border-gray-600 dark:border-gray-400;
-
   position: absolute;
   width: 20px;
   height: 20px;
@@ -36,19 +36,19 @@ html.dark {
   left: 2px;
   transform: rotate(45deg);
   z-index: 1;
+  border: 2px solid var(--transit-marker-border-color);
   border-right: none;
   border-bottom: none;
 }
 
 .transit::before,
 .transit::after {
-  @apply border-2 border-gray-600 dark:border-gray-400;
-
   content: '';
   position: absolute;
   width: 14px;
   height: 14px;
   top: 30px;
+  border: 2px solid var(--transit-marker-border-color);
   border-top: none;
   border-bottom: none;
 }

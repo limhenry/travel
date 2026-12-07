@@ -50,6 +50,8 @@ const flagAlt = computed(() => `Flag of ${props.name}`)
 </script>
 
 <style scoped>
+@reference "~/assets/css/main.css";
+
 .card {
   @apply h-full grid gap-3 border-2 border-gray-600 dark:border-gray-500 px-4 py-3 rounded-md;
   grid-template-rows: 1fr auto;
